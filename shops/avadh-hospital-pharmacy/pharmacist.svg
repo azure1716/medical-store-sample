@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 400" width="320" height="400" role="img" aria-label="Sample pharmacist portrait placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F5EF"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="400" rx="12" fill="url(#bg)"/>
+  <circle cx="160" cy="145" r="52" fill="#0B6E4F" fill-opacity="0.14" stroke="#0B6E4F" stroke-width="2"/>
+  <path d="M74 302 C74 230, 246 230, 246 302 Z" fill="#0B6E4F" fill-opacity="0.12" stroke="#0B6E4F" stroke-width="2"/>
+  <text x="160" y="159" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="38" fill="#0B6E4F">AM</text>
+  <rect x="24" y="324" width="272" height="54" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="160" y="348" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="11" fill="#334155">SAMPLE PHOTO PLACEHOLDER</text>
+  <text x="160" y="366" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="600" font-size="10.5" fill="#0B6E4F">SAMPLE-UPPC-000204</text>
+</svg>

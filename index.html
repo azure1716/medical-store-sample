@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><!--ssr-title-->UP FSDA Pharmacy Disclosure</title>
+    <meta name="description" content="<!--ssr-description-->Public licence, registered pharmacist, and medicine stock disclosure under UP FSDA order of 1 October 2026." />
+    <meta name="theme-color" content="#0B6E4F" />
+
+    <!-- Fonts: Plus Jakarta Sans, IBM Plex Mono, Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Progressive enhancement flag: animations only hide/reveal if JS is running
+      // and the user has not requested reduced motion.
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('motion-ok');
+      }
+    </script>
+    <!--ssr-initial-data-->
+  </head>
+  <body>
+    <div id="root"><!--ssr-outlet--></div>
+    <script type="module" src="/src/entry-client.jsx"></script>
+  </body>
+</html>

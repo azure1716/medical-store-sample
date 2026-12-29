@@ -1,0 +1,1 @@
+# Preserve pre-rendered shop pages; Cloudflare Pages serves /<slug>/index.html natively.

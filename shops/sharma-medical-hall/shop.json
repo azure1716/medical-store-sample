@@ -1,0 +1,69 @@
+{
+  "slug": "sharma-medical-hall",
+  "isSample": true,
+  "mode": "retail",
+  "shortName": {
+    "en": "Sharma Medical Hall",
+    "hi": "शर्मा मेडिकल हॉल"
+  },
+  "name": {
+    "en": "Sharma Medical Hall",
+    "hi": "शर्मा मेडिकल हॉल"
+  },
+  "address": {
+    "en": "Shop No. 14, Sample Market Road, Civil Lines, Kanpur, Uttar Pradesh 208001",
+    "hi": "दुकान सं. 14, सैंपल मार्केट रोड, सिविल लाइंस, कानपुर, उत्तर प्रदेश 208001"
+  },
+  "phoneRaw": "+910000000001",
+  "phoneDisplay": "+91 00000 00001",
+  "mapsUrl": "https://maps.google.com/?q=Civil+Lines+Kanpur+Uttar+Pradesh",
+  "timings": {
+    "en": "Mon – Sat: 8:30 AM – 10:00 PM · Sun: 9:30 AM – 2:00 PM",
+    "hi": "सोम – शनि: सुबह 8:30 – रात 10:00 · रवि: सुबह 9:30 – दोपहर 2:00"
+  },
+  "licences": [
+    {
+      "form": {
+        "en": "Form 20 (Retail Drug Licence)",
+        "hi": "फॉर्म 20 (खुदरा औषधि लाइसेंस)"
+      },
+      "number": "SAMPLE-UP-KN-20-000001",
+      "validUpto": "31 Dec 2029"
+    },
+    {
+      "form": {
+        "en": "Form 21 (Schedule C & C1)",
+        "hi": "फॉर्म 21 (शेड्यूल C एवं C1)"
+      },
+      "number": "SAMPLE-UP-KN-21-000001",
+      "validUpto": "31 Dec 2029"
+    }
+  ],
+  "licenceHolder": {
+    "name": {
+      "en": "Rajeshwar Prasad (Sample Proprietor)",
+      "hi": "राजेश्वर प्रसाद (नमूना स्वामी)"
+    },
+    "address": {
+      "en": "Shop No. 14, Sample Market Road, Civil Lines, Kanpur, Uttar Pradesh 208001",
+      "hi": "दुकान सं. 14, सैंपल मार्केट रोड, सिविल लाइंस, कानपुर, उत्तर प्रदेश 208001"
+    }
+  },
+  "pharmacist": {
+    "name": {
+      "en": "Raghavendra Verma (Sample)",
+      "hi": "राघवेंद्र वर्मा (नमूना)"
+    },
+    "registrationNumber": "SAMPLE-UPPC-000101",
+    "qualification": {
+      "en": "D.Pharm (Diploma in Pharmacy)",
+      "hi": "डी.फार्मा (डिप्लोमा इन फार्मेसी)"
+    },
+    "validUpto": "31 Dec 2028",
+    "dutyHours": {
+      "en": "8:30 AM – 10:00 PM (Full-time)",
+      "hi": "सुबह 8:30 – रात 10:00 (पूर्णकालिक)"
+    },
+    "photo": "pharmacist.svg"
+  }
+}

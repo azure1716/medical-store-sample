@@ -1,0 +1,77 @@
+{
+  "slug": "avadh-hospital-pharmacy",
+  "isSample": true,
+  "mode": "hospital",
+  "shortName": {
+    "en": "Avadh Hospital Pharmacy",
+    "hi": "अवध अस्पताल फार्मेसी"
+  },
+  "name": {
+    "en": "Avadh Hospital Pharmacy",
+    "hi": "अवध अस्पताल फार्मेसी"
+  },
+  "address": {
+    "en": "Ground Floor, OPD Block, Sample Medical Centre, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+    "hi": "भूतल, ओपीडी ब्लॉक, सैंपल मेडिकल सेंटर, गोमती नगर, लखनऊ, उत्तर प्रदेश 226010"
+  },
+  "phoneRaw": "+910000000002",
+  "phoneDisplay": "+91 00000 00002",
+  "mapsUrl": "https://maps.google.com/?q=Gomti+Nagar+Lucknow+Uttar+Pradesh",
+  "timings": {
+    "en": "Open 24 Hours · All Days",
+    "hi": "24 घंटे खुला · सभी दिन"
+  },
+  "licences": [
+    {
+      "form": {
+        "en": "Form 20 (Hospital Retail Licence)",
+        "hi": "फॉर्म 20 (अस्पताल खुदरा लाइसेंस)"
+      },
+      "number": "SAMPLE-UP-LK-20-000002",
+      "validUpto": "31 Mar 2030"
+    },
+    {
+      "form": {
+        "en": "Form 21 (Schedule C & C1)",
+        "hi": "फॉर्म 21 (शेड्यूल C एवं C1)"
+      },
+      "number": "SAMPLE-UP-LK-21-000002",
+      "validUpto": "31 Mar 2030"
+    },
+    {
+      "form": {
+        "en": "Form 20F (Schedule X, if applicable)",
+        "hi": "फॉर्म 20F (शेड्यूल X)"
+      },
+      "number": "SAMPLE-UP-LK-20F-000002",
+      "validUpto": "31 Mar 2030"
+    }
+  ],
+  "licenceHolder": {
+    "name": {
+      "en": "Avadh Care Trust (Sample Licensee)",
+      "hi": "अवध केयर ट्रस्ट (नमूना लाइसेंस धारक)"
+    },
+    "address": {
+      "en": "OPD Block, Sample Medical Centre, Gomti Nagar, Lucknow, Uttar Pradesh 226010",
+      "hi": "ओपीडी ब्लॉक, सैंपल मेडिकल सेंटर, गोमती नगर, लखनऊ, उत्तर प्रदेश 226010"
+    }
+  },
+  "pharmacist": {
+    "name": {
+      "en": "Ananya Mishra (Sample)",
+      "hi": "अनन्या मिश्रा (नमूना)"
+    },
+    "registrationNumber": "SAMPLE-UPPC-000204",
+    "qualification": {
+      "en": "B.Pharm (Bachelor of Pharmacy)",
+      "hi": "बी.फार्मा (बैचलर ऑफ फार्मेसी)"
+    },
+    "validUpto": "31 Dec 2029",
+    "dutyHours": {
+      "en": "Shift A: 8:00 AM – 4:00 PM (Chief Pharmacist)",
+      "hi": "शिफ्ट A: सुबह 8:00 – शाम 4:00 (मुख्य फार्मासिस्ट)"
+    },
+    "photo": "pharmacist.svg"
+  }
+}

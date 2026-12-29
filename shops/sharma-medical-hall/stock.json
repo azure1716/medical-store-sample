@@ -1,0 +1,358 @@
+{
+  "lastUpdated": "2026-12-28",
+  "mode": "retail",
+  "sourceHash": "sample-retail-seed-v1",
+  "totalCount": 50,
+  "items": [
+    {
+      "brand_name": "Allegra 120",
+      "generic_name": "Fexofenadine 120 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 229.6,
+      "in_stock": false
+    },
+    {
+      "brand_name": "Amlokind-AT",
+      "generic_name": "Amlodipine 5 mg + Atenolol 50 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 47.5,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Ascoril LS Syrup",
+      "generic_name": "Levosalbutamol + Ambroxol + Guaiphenesin",
+      "pack_size": "100 ml",
+      "mrp": 128.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Asthalin Inhaler",
+      "generic_name": "Salbutamol 100 mcg",
+      "pack_size": "200 MDI",
+      "mrp": 164.7,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Atorva 10",
+      "generic_name": "Atorvastatin 10 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 104.2,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Augmentin 625 Duo",
+      "generic_name": "Amoxycillin 500 mg + Clavulanic Acid 125 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 223.15,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Azithral 500",
+      "generic_name": "Azithromycin 500 mg",
+      "pack_size": "5 Tabs",
+      "mrp": 131.95,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Becosules Capsules",
+      "generic_name": "B-Complex Forte with Vitamin C",
+      "pack_size": "20 Caps",
+      "mrp": 54.6,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Benadryl Cough Formula",
+      "generic_name": "Diphenhydramine + Ammonium Chloride",
+      "pack_size": "150 ml",
+      "mrp": 149.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Betadine 10% Solution",
+      "generic_name": "Povidone-Iodine 10% w/v",
+      "pack_size": "100 ml",
+      "mrp": 136.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Calpol 500",
+      "generic_name": "Paracetamol 500 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 15.8,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Cetrizet",
+      "generic_name": "Cetirizine 10 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 19.8,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Cifran 500",
+      "generic_name": "Ciprofloxacin 500 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 47.6,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Clopitab 75",
+      "generic_name": "Clopidogrel 75 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 112.5,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Combiflam",
+      "generic_name": "Ibuprofen 400 mg + Paracetamol 325 mg",
+      "pack_size": "20 Tabs",
+      "mrp": 48.2,
+      "in_stock": true
+    },
+    {
+      "brand_name": "D-Rise 60K",
+      "generic_name": "Cholecalciferol (Vitamin D3) 60,000 IU",
+      "pack_size": "4 Caps",
+      "mrp": 152.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Dolo 650",
+      "generic_name": "Paracetamol 650 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 33.76,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Econorm Sachet",
+      "generic_name": "Saccharomyces boulardii 250 mg",
+      "pack_size": "1 Sachet",
+      "mrp": 59.5,
+      "in_stock": false
+    },
+    {
+      "brand_name": "Ecosprin 75",
+      "generic_name": "Aspirin 75 mg",
+      "pack_size": "14 Tabs",
+      "mrp": 5.49,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Electral Powder",
+      "generic_name": "Oral Rehydration Salts (WHO Formula)",
+      "pack_size": "21.8 g Sachet",
+      "mrp": 22.9,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Folvite 5 mg",
+      "generic_name": "Folic Acid 5 mg",
+      "pack_size": "45 Tabs",
+      "mrp": 77.4,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Foracort 200 Inhaler",
+      "generic_name": "Formoterol 6 mcg + Budesonide 200 mcg",
+      "pack_size": "120 MDI",
+      "mrp": 448.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Glycomet 500 SR",
+      "generic_name": "Metformin 500 mg Sustained Release",
+      "pack_size": "20 Tabs",
+      "mrp": 44.8,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Glycomet-GP 1",
+      "generic_name": "Glimepiride 1 mg + Metformin 500 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 146.3,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Lantus SoloStar",
+      "generic_name": "Insulin Glargine 100 IU/ml",
+      "pack_size": "3 ml Pen",
+      "mrp": 698.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Limcee 500",
+      "generic_name": "Ascorbic Acid (Vitamin C) 500 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 24.8,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Meftal-Spas",
+      "generic_name": "Mefenamic Acid 250 mg + Dicyclomine 10 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 53.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Mixtard 30 HM Penfill",
+      "generic_name": "Human Insulin 30/70 (100 IU/ml)",
+      "pack_size": "3 ml Cartridge",
+      "mrp": 329.0,
+      "in_stock": false
+    },
+    {
+      "brand_name": "Monocef 1g Injection",
+      "generic_name": "Ceftriaxone 1 g IV/IM",
+      "pack_size": "1 Vial",
+      "mrp": 66.2,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Montair LC",
+      "generic_name": "Montelukast 10 mg + Levocetirizine 5 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 331.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Moxicip Eye Drops",
+      "generic_name": "Moxifloxacin 0.5% w/v",
+      "pack_size": "5 ml",
+      "mrp": 124.5,
+      "in_stock": false
+    },
+    {
+      "brand_name": "Neurobion Forte",
+      "generic_name": "Vitamin B-Complex Forte with B12",
+      "pack_size": "30 Tabs",
+      "mrp": 41.7,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Norflox-TZ",
+      "generic_name": "Norfloxacin 400 mg + Tinidazole 600 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 118.4,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Omez 20",
+      "generic_name": "Omeprazole 20 mg",
+      "pack_size": "20 Caps",
+      "mrp": 65.4,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Ondem 4",
+      "generic_name": "Ondansetron 4 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 54.6,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Orofer XT",
+      "generic_name": "Ferrous Ascorbate + Folic Acid",
+      "pack_size": "10 Tabs",
+      "mrp": 198.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Otrivin Oxy Fast Relief",
+      "generic_name": "Oxymetazoline Hydrochloride 0.05%",
+      "pack_size": "10 ml",
+      "mrp": 104.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Pan 40",
+      "generic_name": "Pantoprazole 40 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 169.5,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Pan-D",
+      "generic_name": "Pantoprazole 40 mg + Domperidone 30 mg",
+      "pack_size": "15 Caps",
+      "mrp": 213.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Refresh Tears Eye Drops",
+      "generic_name": "Carboxymethylcellulose Sodium 0.5%",
+      "pack_size": "10 ml",
+      "mrp": 159.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Rosuvas 10",
+      "generic_name": "Rosuvastatin 10 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 214.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Shelcal 500",
+      "generic_name": "Elemental Calcium 500 mg + Vitamin D3 250 IU",
+      "pack_size": "15 Tabs",
+      "mrp": 144.3,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Soframycin Skin Cream",
+      "generic_name": "Framycetin Sulphate 1% w/w",
+      "pack_size": "30 g Tube",
+      "mrp": 56.8,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Taxim-O 200",
+      "generic_name": "Cefixime 200 mg",
+      "pack_size": "10 Tabs",
+      "mrp": 118.5,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Telma 40",
+      "generic_name": "Telmisartan 40 mg",
+      "pack_size": "30 Tabs",
+      "mrp": 242.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Telma-H",
+      "generic_name": "Telmisartan 40 mg + Hydrochlorothiazide 12.5 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 295.0,
+      "in_stock": false
+    },
+    {
+      "brand_name": "Thyronorm 50 mcg",
+      "generic_name": "Levothyroxine Sodium 50 mcg",
+      "pack_size": "120 Tabs",
+      "mrp": 206.4,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Udapa 10",
+      "generic_name": "Dapagliflozin 10 mg",
+      "pack_size": "15 Tabs",
+      "mrp": 210.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Volini Gel",
+      "generic_name": "Diclofenac Diethylamine + Linseed Oil + Menthol",
+      "pack_size": "30 g Tube",
+      "mrp": 145.0,
+      "in_stock": true
+    },
+    {
+      "brand_name": "Zerodol-SP",
+      "generic_name": "Aceclofenac + Paracetamol + Serratiopeptidase",
+      "pack_size": "10 Tabs",
+      "mrp": 127.0,
+      "in_stock": true
+    }
+  ]
+}
